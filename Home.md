@@ -1,3 +1,3 @@
 Welcome to the download wiki!
 
-[https://github.com/FrankFeng/Spoon-Knife/raw/master/Installer%20windows.zip Download]
+[Download installer](http://dl.bintray.com/olga-yakovleva/RHVoice/RHVoice-0.5.nvda-addon)
